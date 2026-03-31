@@ -3,7 +3,7 @@ package com.snapurl.snapurl_backend.controller;
 import com.snapurl.snapurl_backend.dto.AuthResponse;
 import com.snapurl.snapurl_backend.dto.LoginRequest;
 import com.snapurl.snapurl_backend.dto.RegisterRequest;
-import com.snapurl.snapurl_backend.Service.UserService;
+import com.snapurl.snapurl_backend.service.UserService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;

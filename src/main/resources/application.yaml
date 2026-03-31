@@ -2,27 +2,27 @@ spring:
   application:
     name: snapurl-backend
 
-  # ── PostgreSQL Datasource ──
+  # PostgreSQL datasource
   datasource:
     url: jdbc:postgresql://localhost:5432/snapurl
     username: postgres
     password: postgres
     driver-class-name: org.postgresql.Driver
 
-  # ── JPA / Hibernate ──
+  # JPA / Hibernate
   jpa:
     hibernate:
       ddl-auto: update
+    open-in-view: false
     show-sql: true
     properties:
       hibernate:
         format_sql: true
-        dialect: org.hibernate.dialect.PostgreSQLDialect
 
 server:
   port: 8080
 
-# ── Application Custom Properties ──
+# Application custom properties
 app:
   jwt:
     secret: 404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970  # Change in production!
